@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "US CBP CROSS Customs Rulings - 2,456 decisions"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 2,456 US CBP CROSS tariff classification rulings by HS heading, HTS code, date or subject text. Embedded public-domain data, pay per record."
+url: "https://apify.com/phonic_lily/us-cbp-customs-rulings"
+repository-code: "https://github.com/adminglobalcostdata/us-cbp-customs-rulings"
+date-released: 2026-11-14
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - cbp

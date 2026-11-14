@@ -1,0 +1,34 @@
+{
+ "columns": [
+  {
+   "name": "hs4",
+   "type": "string",
+   "description": "HS heading the ruling was collected under."
+  },
+  {
+   "name": "ruling_number",
+   "type": "string",
+   "description": "Ruling number."
+  },
+  {
+   "name": "ruling_date",
+   "type": "string",
+   "description": "Ruling date (YYYY-MM-DD)."
+  },
+  {
+   "name": "subject",
+   "type": "string",
+   "description": "Ruling subject."
+  },
+  {
+   "name": "ruling_office",
+   "type": "string",
+   "description": "ny = New York, hq = Headquarters."
+  },
+  {
+   "name": "hts_codes",
+   "type": "array",
+   "description": "HTS codes cited."
+  }
+ ]
+}
